@@ -1,10 +1,38 @@
+<!-- NEW: header banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0b6e2e&height=140&section=header" width="100%" alt="" />
+
 <h1>Hi 👋, I'm Soham J Suryawanshi</h1>
 
 <h3>🚀 An enthusiastic and ambitious Full Stack Developer, AI Engineer, and Data Analyst from Pune,India</h3>
 
+<!-- NEW: typing line -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00FF41&width=650&lines=SDE+I+%40+Aleph+Technologies;Machine+Learning+%7C+Service+Ownership;From+data+to+deployed+services" alt="SDE I at Aleph Technologies, Machine Learning" />
+
 ---
 
 <img src="matrix_wide_message.gif" width="1000" />
+
+---
+
+<!-- NEW: current role -->
+### 💼 What I'm Doing Now
+
+**Software Development Engineer I (Machine Learning) @ Aleph Technologies**
+
+- 🧩 I have ownership of services and work with greater independence
+- 🧠 I work across the Machine Learning stack, from data and models to deployment
+- 🌍 Represented my company on a 15-day business trip to Dubai
+
+```mermaid
+flowchart LR
+    A[Problem] --> B[Data]
+    B --> C[Model]
+    C --> D[Evaluation]
+    D --> E[Service]
+    E --> F[Deployment]
+    F --> G[Monitoring]
+    G -.feedback.-> B
+```
 
 ---
 
@@ -44,6 +72,17 @@ I'm a highly driven developer with hands-on experience building scalable full st
 | React | Node.js | Express | OpenCV | TensorFlow | Pandas |
 |-------|---------|---------|--------|------------|--------|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40"/> | <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40"/> | <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/> |
+
+<!-- NEW: ML stack -->
+#### 🔹 Machine Learning & MLOps
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 #### 🔹 Databases
 
@@ -103,3 +142,6 @@ I'm a highly driven developer with hands-on experience building scalable full st
     </td>
   </tr>
 </table>
+
+<!-- NEW: footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e2e,100:000000&height=100&section=footer" width="100%" alt="" />
