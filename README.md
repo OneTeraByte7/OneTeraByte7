@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b6e2e,100:001a0a&height=240&section=header&text=Soham%20J%20Suryawanshi&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=SDE%20I%20%C2%B7%20Backend%2C%20System%20Design%20%26%20Machine%20Learning&descSize=17&descAlignY=68" width="100%" alt="Soham J Suryawanshi, SDE I: Backend, System Design and Machine Learning" />
+<img src="banner.svg" width="100%" alt="Soham J Suryawanshi, SDE I: Backend, System Design and Machine Learning" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00C853&center=true&vCenter=true&width=700&lines=Designing+systems+and+microservices;Building+fast%2C+concurrent+backends;Keeping+services+up+and+reliable;Bringing+ML+into+production" alt="Designing systems, building fast backends, keeping services reliable and bringing ML into production" />
 
@@ -103,8 +103,8 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=oneterabyte7&show_icons=true&locale=en&theme=onedark&hide_border=true" alt="GitHub stats" height="180" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oneterabyte7&layout=compact&theme=onedark&hide_border=true" alt="Top languages" height="180" />
+<img src="https://github-stats-extended.vercel.app/api?username=oneterabyte7&show_icons=true&locale=en&theme=onedark&hide_border=true" alt="GitHub stats" height="180" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=oneterabyte7&layout=compact&theme=onedark&hide_border=true" alt="Top languages" height="180" />
 
 <img src="https://streak-stats.demolab.com?user=oneterabyte7&theme=onedark&hide_border=true" alt="GitHub streak" height="180" />
 
@@ -116,7 +116,7 @@ flowchart LR
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=oneterabyte7&theme=onedark&no-frame=true&column=7" alt="GitHub trophies" />
+    <img src="https://github-trophies.vercel.app/?username=oneterabyte7&theme=onedark&no-frame=true&column=7" alt="GitHub trophies" />
   </a>
 </div>
 
