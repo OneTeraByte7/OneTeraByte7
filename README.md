@@ -66,7 +66,12 @@ flowchart LR
 
 🌍 **Beyond the code:** represented my company on a **15-day business trip to Dubai**.
 
-🏆 **Highlight:** **3rd Place, IEEE CodeClash International Hackathon 2025**
+## 🏆 Achievements
+
+- 🚀 Participated in **21+ hackathons** and **won 4**
+- 🇮🇳 **Top 5 Finalist**, Smart India Hackathon 2025
+- 🥉 **3rd Place**, IEEE CodeClash International Hackathon 2025
+- 🌐 **Global Ambassador**, Stanford Code in Place (since 2024)
 
 ## 🧰 Toolkit
 
